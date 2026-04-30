@@ -467,6 +467,16 @@ message ModuleConfig {
   }
 
   /*
+   * Solar Light Config
+   */
+  message SolarLightConfig {
+    /*
+     * Preferences for the SolarLightModule
+     */
+    bool enabled = 1;
+  }
+
+  /*
    * External Notifications Config
    */
   message ExternalNotificationConfig {
@@ -940,6 +950,11 @@ message ModuleConfig {
      * TAK team/role configuration for TAK_TRACKER
      */
     TAKConfig tak = 16;
+
+    /*
+     * Solar lighting control module
+     */
+    SolarLightConfig solar_light = 17;
   }
 
   /*
